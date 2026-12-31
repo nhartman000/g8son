@@ -191,3 +191,11 @@ If a stochastic model is used inside an atomic gate, that gate's internal infere
 ## 14. Scope boundary
 
 The G8SON standard defines the bounded gate file and its execution semantics. It does not fully specify `.gst`, `.ork`, `.qson`, `.mg8`, or `.mg8pk`; those are separate MG8 file-family specifications.
+
+## 15. Rule-owner authority in the MG8 engineering standard
+
+Under the [Policy Authority and Independent Replay profile v0.1](https://github.com/nhartman000/mg8/blob/main/spec/policy_authority_replay_v0.1.md), the policymaker or authorized delegate owns, writes, approves, versions and signs G8SON; the context provider supplies GST and cannot alter those rules. The independent operator executes the authorized gate set; the runtime writes QSON. The decision authority retains final approval.
+
+The profile requires an approved minimum required gate set and applicability/coverage rules; every included or excluded gate must be justified within that authority. A model can propose additions or supply declared assessment evidence, never unilaterally remove or relax an approved requirement. Preserve the canonical 1–3 gates per file and stable file/gate identity. Bind the approved version and source digest to the execution. Signed policy packaging and trust verification are explicit profile requirements, not capabilities implied merely by the v1 JSON Schema.
+
+For this admission profile, INTERMEDIATE is unresolved, never permission; FAIL or unresolved required gates cannot be bypassed by a score, customer assertion or override. Any authorized revision is recorded separately and evaluated against the new policy version. ADMITTED, HELD and NEEDS_MORE are case-level dispositions, not new gate result enums.
