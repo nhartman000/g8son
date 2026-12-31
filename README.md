@@ -138,4 +138,8 @@ This repository defines the generic G8SON standard. Domain-specific policy, lega
 
 ## License
 
-Copyright (c) 2026 American Milestone Inc. All rights reserved. Original code and independently authored specifications are publicly viewable for evaluation only — see [LICENSE](LICENSE). Copies obtained earlier under the previous MIT license keep the rights that license granted.
+Copyright (c) 2026 American Milestone Inc.
+
+The American Milestone-authored G8SON specification, schema, examples and other materials in this repository are licensed under the [Apache License, Version 2.0](LICENSE) (SPDX: Apache-2.0). This permits adoption, independent implementation and commercial use under the license's terms.
+
+The format is licensed separately from the rule owner's actual gate content. Publishing the format does not require an institution to disclose or license its proprietary policies, customer evidence, or separately distributed runtime implementations. This repository's license does not relicense other repositories or separately licensed software. Third-party materials remain subject to their respective licenses; existing rights from earlier licenses remain intact. See [NOTICE](NOTICE) for attribution and scope.
